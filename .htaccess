@@ -31,6 +31,9 @@ ErrorDocument 404 /404.html
 # --- Default index ---
 DirectoryIndex index.html
 
+# --- Video caption files: browsers (Firefox) need text/vtt to show captions ---
+AddType text/vtt .vtt
+
 # --- Browser Caching (1 year for static assets) ---
 <IfModule mod_expires.c>
   ExpiresActive On
