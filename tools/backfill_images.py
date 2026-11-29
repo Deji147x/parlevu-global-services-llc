@@ -90,7 +90,11 @@ def main():
         if not args.apply:
             continue
         prompt = f"{slug.replace('-', ' ')}, real estate editorial photography, no text, no watermark"
-        result = gen_img(slug, prompt)
+        try:
+            result = gen_img(slug, prompt)
+        except RuntimeError as e:
+            result = "http-fail"
+            print(f"    {e}")
         if result.startswith("http"):
             print("    still failing - left on fallback")
             failed += 1

@@ -82,7 +82,8 @@ def check_logs(days):
     push_fail = text.count("git push failed")
     fallback = len(re.findall(r"fallback engine", text))
     ollama = len(re.findall(r"ollama engine", text))
-    img = text.count("IMAGE FALLBACK")
+    # "NO IMAGE" = the shared image service found nothing on-topic and the post was held back.
+    img = text.count("IMAGE FALLBACK") + text.count("NO IMAGE:")
 
     # A count alone cries wolf: failures already fixed keep reporting until they
     # age out of the window. Recency narrowed that, but not enough -- a push
