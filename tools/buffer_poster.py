@@ -182,9 +182,11 @@ def create_post(token, channel_id, service, text, due_at, link=None, image=None,
     without an image cannot publish there. Buffer fetches the image by URL,
     which is why the calendar stores live URLs rather than local paths.
     """
-    if service == "instagram" and not image:
+    # House rule: no post goes to ANY channel without an image (Instagram
+    # would reject it anyway; Facebook and GBP would publish a bare text post).
+    if not image:
         raise RuntimeError(
-            "Instagram requires media and this entry has no image. "
+            "No image on this entry, and every channel requires one. "
             "Run tools/attach_faq_images.py --apply.")
     if service == "instagram":
         metadata = {"instagram": {"type": "post", "shouldShareToFeed": True}}
