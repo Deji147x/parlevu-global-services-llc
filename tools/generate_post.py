@@ -406,6 +406,8 @@ def render(brief, post, hero_img, published_slugs) -> str:
         "{{META_DESC}}": esc(post["meta_desc"]),
         "{{FILENAME}}": filename,
         "{{HERO_IMG}}": hero_img,
+        # og:image must be absolute; a stock-photo fallback already is.
+        "{{HERO_ABS}}": hero_img if hero_img.startswith("http") else f"https://parlevugloballlc.com/{hero_img}",
         "{{IMG_ALT}}": esc(f"{brief['primary_keyword']} — {place}"),
         "{{CATEGORY}}": esc(brief["category"]),
         "{{HEADER_H1}}": esc(brief["category"]),
