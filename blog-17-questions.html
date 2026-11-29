@@ -294,11 +294,17 @@
     <!-- LEAD MAGNET (mid-article) -->
     <div class="lead-magnet-box" id="printable-checklist">
       <h3>📋 Get Your Free Home Buyer Question Checklist</h3>
-      <p>Download the printable PDF version of all 17 questions — formatted to take to every showing. Never miss a critical question again.</p>
-      <form class="lead-magnet-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <input type="email" name="email" placeholder="Enter your email address" required/>
-        <button type="submit">Send My Checklist</button>
+      <p>Enter your name and email to unlock a printable copy of all 17 questions to take to every showing. Never miss a critical question again.</p>
+      <form class="lead-magnet-form" id="checklistForm" novalidate>
+        <input type="text" name="name" placeholder="First name" autocomplete="given-name" required/>
+        <input type="email" name="email" placeholder="Email address" autocomplete="email" required/>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"/>
+        <button type="submit">Get My Checklist</button>
       </form>
+      <div id="checklistDone" hidden style="margin:0 auto 16px">
+        <p style="margin-bottom:14px">Thanks, your checklist is ready.</p>
+        <button type="button" id="checklistPrint" class="lead-magnet-print" style="background:var(--gold);color:var(--navy);border:none;padding:13px 24px;border-radius:var(--radius);font-family:'Montserrat',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;cursor:pointer">Print the checklist</button>
+      </div>
       <p style="font-size:.75rem;color:rgba(255,255,255,.5);margin:0">No spam. Unsubscribe anytime. We respect your privacy.</p>
       <div class="checklist-items">
         <div class="checklist-col">
@@ -598,7 +604,7 @@ window.addEventListener('load', function() {
   document.body.appendChild(script);
 }, false);
 </script>
-<script src="main.js?v=20261128" defer></script>
+<script src="main.js?v=20261129" defer></script>
 <script src="/parlevu-estimator.js?v=20261128" defer data-api="https://api.parlevugloballlc.com"></script>
 </body>
 </html>

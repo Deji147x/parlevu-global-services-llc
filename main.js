@@ -216,7 +216,8 @@ document.addEventListener('DOMContentLoaded', function () {
     if (f && f.id && !formStarted[f.id]) formStarted[f.id] = Date.now();
   }, true);
 
-  function submitLead(data, formId) {
+  // onDone: optional; when given, the visitor stays on the page instead of going to thank-you.html.
+  function submitLead(data, formId, onDone) {
     var attr = attribution();
     var eventId = newEventId();
     var formMs = formStarted[formId] ? Date.now() - formStarted[formId] : 0;
@@ -230,7 +231,7 @@ document.addEventListener('DOMContentLoaded', function () {
     pushToHubSpot(data);
     whenHubSpotReady(function (delivered) {
       if (delivered) clearLead(ticket);
-      window.location.href = 'thank-you.html';
+      if (onDone) onDone(); else window.location.href = 'thank-you.html';
     });
   }
 
@@ -398,6 +399,30 @@ document.addEventListener('DOMContentLoaded', function () {
       submitLead(data, 'contactForm');
     });
   }
+
+  /* ── Checklist lead magnet (blog-17-questions) ─────────────
+     Email is required here; the visitor stays on the page and
+     gets a print button for the checklist right away. */
+  const checklistForm = document.getElementById('checklistForm');
+  if (checklistForm) {
+    checklistForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(this).entries());
+      const problem = !(data.email || '').trim() ? 'Please add your email address.' : leadProblem(data);
+      if (showFormProblem(this, problem)) return;
+      const btn = this.querySelector('button[type="submit"]');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+      const form = this;
+      submitLead(data, 'checklistForm', function () {
+        const done = document.getElementById('checklistDone');
+        form.style.display = 'none';  // the form's flex CSS would override the hidden attribute
+        if (done) done.hidden = false;
+      });
+    });
+  }
+  const printBtn = document.getElementById('checklistPrint');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
 
   // Inline message above the submit button; returns true when there is a problem.
   function showFormProblem(form, msg) {
