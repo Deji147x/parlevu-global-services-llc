@@ -2179,8 +2179,9 @@
       "hub": "sell-house-fast-washington-dc.html",
       "image_prompt": "FSBO vs. Cash Sale in Washington DC, Washington DC, residential house exterior, documentary photo style, soft morning light, no text, no watermark",
       "cta_variant": "offer",
-      "status": "queued",
-      "publish_date": "2026-11-30"
+      "status": "published",
+      "publish_date": "2026-11-30",
+      "published_on": "2026-11-30"
     },
     {
       "slug": "best-time-to-sell-md",
