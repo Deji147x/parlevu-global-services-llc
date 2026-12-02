@@ -2219,8 +2219,9 @@
       "hub": "sell-house-fast-virginia.html",
       "image_prompt": "Best (and Worst) Time to Sell a House in Virginia, Virginia, residential house exterior, editorial photo style, golden hour lighting, no text, no watermark",
       "cta_variant": "consult",
-      "status": "queued",
-      "publish_date": "2026-12-02"
+      "status": "published",
+      "publish_date": "2026-12-02",
+      "published_on": "2026-12-02"
     },
     {
       "slug": "best-time-to-sell-dc",
