@@ -2239,8 +2239,9 @@
       "hub": "sell-house-fast-washington-dc.html",
       "image_prompt": "Best (and Worst) Time to Sell a House in Washington DC, Washington DC, residential house exterior, professional real estate photography, warm natural light, no text, no watermark",
       "cta_variant": "call",
-      "status": "queued",
-      "publish_date": "2026-12-03"
+      "status": "published",
+      "publish_date": "2026-12-03",
+      "published_on": "2026-12-03"
     },
     {
       "slug": "market-update-md",
