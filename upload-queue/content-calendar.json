@@ -2259,8 +2259,9 @@
       "hub": "sell-house-fast-maryland.html",
       "image_prompt": "Maryland Housing Market Update, Maryland, residential house exterior, editorial photo style, golden hour lighting, no text, no watermark",
       "cta_variant": "call",
-      "status": "queued",
-      "publish_date": "2026-12-04"
+      "status": "published",
+      "publish_date": "2026-12-04",
+      "published_on": "2026-12-04"
     },
     {
       "slug": "market-update-va",
