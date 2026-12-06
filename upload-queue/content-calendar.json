@@ -2299,8 +2299,9 @@
       "hub": "sell-house-fast-washington-dc.html",
       "image_prompt": "Washington DC Housing Market Update, Washington DC, residential house exterior, professional real estate photography, warm natural light, no text, no watermark",
       "cta_variant": "consult",
-      "status": "queued",
-      "publish_date": "2026-12-06"
+      "status": "published",
+      "publish_date": "2026-12-06",
+      "published_on": "2026-12-06"
     },
     {
       "slug": "home-values-md",
