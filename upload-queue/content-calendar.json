@@ -2319,8 +2319,9 @@
       "hub": "sell-house-fast-maryland.html",
       "image_prompt": "What's My House Worth? Understanding Maryland Home Values, Maryland, residential house exterior, editorial photo style, golden hour lighting, no text, no watermark",
       "cta_variant": "consult",
-      "status": "queued",
-      "publish_date": "2026-12-07"
+      "status": "published",
+      "publish_date": "2026-12-07",
+      "published_on": "2026-12-07"
     },
     {
       "slug": "home-values-va",
