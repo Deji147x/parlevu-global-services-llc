@@ -2339,8 +2339,9 @@
       "hub": "sell-house-fast-virginia.html",
       "image_prompt": "What's My House Worth? Understanding Virginia Home Values, Virginia, residential house exterior, professional real estate photography, warm natural light, no text, no watermark",
       "cta_variant": "consult",
-      "status": "queued",
-      "publish_date": "2026-12-08"
+      "status": "published",
+      "publish_date": "2026-12-08",
+      "published_on": "2026-12-08"
     },
     {
       "slug": "home-values-dc",
