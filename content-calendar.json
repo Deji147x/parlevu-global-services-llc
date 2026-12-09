@@ -2359,8 +2359,9 @@
       "hub": "sell-house-fast-washington-dc.html",
       "image_prompt": "What's My House Worth? Understanding Washington DC Home Values, Washington DC, residential house exterior, clean architectural photography, bright daylight, no text, no watermark",
       "cta_variant": "call",
-      "status": "queued",
-      "publish_date": "2026-12-09"
+      "status": "published",
+      "publish_date": "2026-12-09",
+      "published_on": "2026-12-09"
     },
     {
       "slug": "winter-selling-md",
