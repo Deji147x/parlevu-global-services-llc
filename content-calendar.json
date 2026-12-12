@@ -2399,8 +2399,9 @@
       "hub": "sell-house-fast-virginia.html",
       "image_prompt": "Selling Your Virginia House in the Off-Season, Virginia, residential house exterior, professional real estate photography, warm natural light, no text, no watermark",
       "cta_variant": "offer",
-      "status": "queued",
-      "publish_date": "2026-12-11"
+      "status": "published",
+      "publish_date": "2026-12-11",
+      "published_on": "2026-12-12"
     },
     {
       "slug": "winter-selling-dc",
