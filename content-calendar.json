@@ -2419,8 +2419,9 @@
       "hub": "sell-house-fast-washington-dc.html",
       "image_prompt": "Selling Your Washington DC House in the Off-Season, Washington DC, residential house exterior, clean architectural photography, bright daylight, no text, no watermark",
       "cta_variant": "offer",
-      "status": "queued",
-      "publish_date": "2026-12-12"
+      "status": "published",
+      "publish_date": "2026-12-12",
+      "published_on": "2026-12-14"
     },
     {
       "slug": "fsbo-maryland-complete-guide",
