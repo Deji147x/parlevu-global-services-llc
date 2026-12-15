@@ -6792,9 +6792,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "consult",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-13",
-      "cluster": "as-is"
+      "cluster": "as-is",
+      "published_on": "2026-12-15"
     },
     {
       "slug": "fast-cash-offer-home",
