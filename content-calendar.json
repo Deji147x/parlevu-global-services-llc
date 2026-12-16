@@ -6861,9 +6861,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "consult",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-14",
-      "cluster": "speed"
+      "cluster": "speed",
+      "published_on": "2026-12-16"
     },
     {
       "slug": "7-day-closing",
