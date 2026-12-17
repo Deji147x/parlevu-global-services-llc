@@ -6884,9 +6884,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "call",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-15",
-      "cluster": "speed"
+      "cluster": "speed",
+      "published_on": "2026-12-17"
     },
     {
       "slug": "sell-before-deadline",
