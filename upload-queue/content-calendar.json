@@ -6930,9 +6930,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "offer",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-17",
-      "cluster": "cash"
+      "cluster": "cash",
+      "published_on": "2026-12-19"
     },
     {
       "slug": "no-appraisal-sale",
