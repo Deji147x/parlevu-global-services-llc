@@ -6953,9 +6953,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "consult",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-18",
-      "cluster": "cash"
+      "cluster": "cash",
+      "published_on": "2026-12-20"
     },
     {
       "slug": "home-buying-cash",
