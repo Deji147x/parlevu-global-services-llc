@@ -6976,9 +6976,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "call",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-19",
-      "cluster": "cash"
+      "cluster": "cash",
+      "published_on": "2026-12-21"
     },
     {
       "slug": "avoid-financing-delays",
