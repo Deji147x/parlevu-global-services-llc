@@ -7045,9 +7045,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "consult",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-21",
-      "cluster": "distressed"
+      "cluster": "distressed",
+      "published_on": "2026-12-23"
     },
     {
       "slug": "water-damaged-home",
