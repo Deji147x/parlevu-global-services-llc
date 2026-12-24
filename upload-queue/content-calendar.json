@@ -7068,9 +7068,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "call",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-22",
-      "cluster": "distressed"
+      "cluster": "distressed",
+      "published_on": "2026-12-24"
     },
     {
       "slug": "code-violation-house",
