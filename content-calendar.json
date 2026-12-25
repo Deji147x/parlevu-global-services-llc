@@ -7091,9 +7091,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "offer",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-23",
-      "cluster": "distressed"
+      "cluster": "distressed",
+      "published_on": "2026-12-25"
     },
     {
       "slug": "storm-damaged-property",
