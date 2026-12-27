@@ -7114,9 +7114,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "consult",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-24",
-      "cluster": "distressed"
+      "cluster": "distressed",
+      "published_on": "2026-12-27"
     },
     {
       "slug": "inherited-property-buyers",
