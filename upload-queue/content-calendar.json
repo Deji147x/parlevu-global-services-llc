@@ -7137,9 +7137,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "offer",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-25",
-      "cluster": "probate"
+      "cluster": "probate",
+      "published_on": "2026-12-28"
     },
     {
       "slug": "sell-probate-property",
