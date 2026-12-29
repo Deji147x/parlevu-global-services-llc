@@ -7160,9 +7160,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "consult",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-26",
-      "cluster": "probate"
+      "cluster": "probate",
+      "published_on": "2026-12-29"
     },
     {
       "slug": "estate-home-sale",
