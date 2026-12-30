@@ -7183,9 +7183,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "call",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-27",
-      "cluster": "probate"
+      "cluster": "probate",
+      "published_on": "2026-12-30"
     },
     {
       "slug": "divorce-property-sale",
