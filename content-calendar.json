@@ -7206,9 +7206,10 @@
       "youtube_embed": null,
       "external_links": [],
       "cta_variant": "offer",
-      "status": "queued",
+      "status": "published",
       "publish_date": "2026-12-28",
-      "cluster": "divorce"
+      "cluster": "divorce",
+      "published_on": "2027-01-01"
     },
     {
       "slug": "marital-home-sale",
